@@ -1,0 +1,32 @@
+# Артефакты сборки
+*.o
+*.obj
+*.exe
+*.out
+*.a
+*.so
+*.dll
+app
+app.exe
+
+# Папки сборки
+build/
+bin/
+obj/
+Debug/
+Release/
+cmake-build-*/
+
+# IDE
+.vscode/
+.idea/
+*.user
+*.suo
+*.vcxproj.user
+
+# Временные
+*.tmp
+*.log
+*~
+.DS_Store
+Thumbs.db
